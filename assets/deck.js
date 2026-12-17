@@ -17,7 +17,7 @@
       '<div class="t-head"><span class="t-sec">' + esc(s[lang]) + '</span><span class="t-num">№' + c.id.slice(1) + '</span>' +
       '<svg class="t-ic" viewBox="0 0 84 84" aria-hidden="true">' + D.icons[s.icon] + '</svg></div>' +
       '<div class="t-body"><h3 class="t-title">' + esc(t[0]) + '</h3><p class="t-desc">' + esc(t[1]) + '</p>' +
-      '<div class="t-chips"><span class="chip">' + '●●●'.slice(0, c.b) + ' ' + L.budget[c.b] + '</span><span class="chip">' + L.place[c.p] + '</span></div></div></div>';
+      '<div class="t-chips"><span class="chip"><span class="dots">' + '<i></i><i></i><i></i>'.slice(0, 7 * c.b) + '</span> ' + L.budget[c.b] + '</span><span class="chip">' + L.place[c.p] + '</span></div></div></div>';
   }
 
   var table = document.getElementById('table'), dealt = document.getElementById('dealt');

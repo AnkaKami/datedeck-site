@@ -94,6 +94,10 @@ p{margin:0}
 .t-desc{font:400 5.6cqw/1.4 var(--body);color:var(--ink-soft);margin-top:3.5cqw;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
 .t-chips{margin-top:auto;display:flex;gap:2.5cqw;flex-wrap:wrap}
 .chip{border:1.5px solid var(--ink);border-radius:99px;padding:1.2cqw 3.2cqw;font:600 4.4cqw/1.2 var(--body);white-space:nowrap}
+/* точки бюджета рисуем сами: в Golos и Rubik нет символа ●, а запасной шрифт на Mac шире и переносит плашки на вторую строку */
+.dots{display:inline-flex;gap:.18em;vertical-align:.08em}
+.dots i,i.dot{display:inline-block;width:.66em;height:.66em;border-radius:50%;background:currentColor}
+i.dot{vertical-align:.02em;margin:0 .06em}
 
 @media (max-width:900px){
   .hero{grid-template-columns:1fr}
