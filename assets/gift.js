@@ -20,7 +20,7 @@
     $('open').textContent = T.g_open; $('copy').textContent = T.g_copy;
     document.querySelector('.once').textContent = T.g_once;
     document.querySelectorAll('.g-steps li').forEach(function (li, i) { li.textContent = T.g_steps[i]; });
-    var st = document.querySelector('.store span'); if (st) st.innerHTML = '<small>' + T.soon_sub + '</small>' + T.soon;
+    var st = document.querySelector('.store img'); if (st) { st.src = '/assets/app-store-en.svg'; st.alt = T.store_alt; }
     var home = document.querySelector('.nf a'); if (home) home.href = '/en/';
     document.querySelectorAll('.brand').forEach(function (b) { b.href = '/en/'; b.querySelector('span').textContent = 'Date Deck'; });
     var lg = document.querySelector('a.lang'); if (lg) { lg.textContent = 'RU'; lg.dataset.lang = 'ru'; lg.href = location.pathname + location.search; lg.onclick = function () { try { localStorage.setItem('dd-lang', 'ru'); } catch (e) {} }; }
